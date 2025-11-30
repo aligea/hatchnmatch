@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Simulasi Attack</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link href="lib/bootstrap/dist/css/bootstrap.min.css" type="text/css" rel="stylesheet" />
+        <style>
+            .input{
+                width: 50px;
+            }
+            table td {
+
+                padding-right: 5px;
+            }
+        </style>
+    </head>
+    <body ng-app="gamesapp">
+
+        <div class="container" ng-controller="Controller">
+            <div class="row">
+                <div class="col-xs-4" >
+                    <div class="text-info">
+                        Attacker
+                    </div>
+                    <table class="table table-bordered table-condensed">
+                        <tr valign="top">
+                            <td>
+                                <input type="text" class="input" ng-model="form.attacker[0]">
+                                <div>Level:</div>
+                                <input type="text" class="input" ng-model="form.attackerLevel[0]">
+                            </td>
+                            <td>
+                                <input type="text" class="input" ng-model="form.attacker[1]">
+                                <div>Level:</div>
+                                <input type="text" class="input" ng-model="form.attackerLevel[1]">
+                            </td>
+                            <td>
+                                <input type="text" class="input" ng-model="form.attacker[2]">
+                                <div>Level:</div>
+                                <input type="text" class="input" ng-model="form.attackerLevel[2]">
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div>
+                        Bonus Attack curi serangan : 
+                        <input type="text" class="input" ng-model="attackSpecial"> %
+                    </div>
+                </div>
+                <div class="col-xs-2 text-center">
+
+
+                    <div>
+                        Detik <br>
+
+                        <input type="text" class="input" ng-model="form.duration">
+                    </div>
+                    <br>
+
+                    <button type="button" class="btn btn-primary" ng-click="fight()">Start !</button>
+                </div>
+
+                <div class="col-xs-6">
+                    <div class="text-info">
+                        Defender
+                    </div>
+
+                    <table class="table table-bordered table-condensed">
+                        <tr valign="top">
+                            <td>
+                                <input type="text" class="input" ng-model="form.defender[0]">
+                                <div>Level: </div>
+                                <input type="text" class="input" ng-model="form.defenderLevel[0]">
+                            </td>
+                            <td>
+                                <input type="text" class="input" ng-model="form.defender[1]">
+                                <div>Level:</div>
+                                <input type="text" class="input" ng-model="form.defenderLevel[1]">
+                            </td>
+                            <td>
+                                <input type="text" class="input" ng-model="form.defender[2]">
+                                <div>Level:</div>
+                                <input type="text" class="input" ng-model="form.defenderLevel[2]">
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table class="table table-bordered table-condensed">
+                        <tr>
+                            <td>
+                                <div>Jumlah decor</div>
+                                <input type="text" class="input" ng-model="form.totalDecor">
+                            </td>
+                            <td>
+                                <div>Decor HP</div>
+                                <input type="text" class="input" ng-model="form.decorHp">
+                            </td>
+                            <td>
+                                <div>M Gold HP</div>
+                                <input type="text" class="input" ng-model="form.mgoldHp">
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <div>Result : <span id="countdown" class="text-info"></span></div>
+                <div class="row">
+                    <div class="col-xs-6">
+                        <table class="table table-bordered table-condensed">
+                            <tr>
+                                <td>
+                                    <div id="a_0_name">char ke -1</div>
+                                    <div>HP : <span id="a_0_hp">0</span>%</div>
+                                    <button class="btn btn-sm btn-warning" type="button" ng-click="escapeAttack(0)">Go!</button>
+                                </td>
+                                <td>
+                                    <div id="a_1_name">char ke -2</div>
+                                    <div>HP : <span id="a_1_hp">0</span>%</div>
+                                    <button class="btn btn-sm btn-warning" type="button" ng-click="escapeAttack(1)">Go!</button>
+
+                                </td>
+                                <td>
+                                    <div id="a_2_name">char ke -3</div>
+                                    <div>HP : <span id="a_2_hp">0</span>%</div>
+                                    <button class="btn btn-sm btn-warning" type="button" ng-click="escapeAttack(2)">Go!</button>
+
+                                </td>
+
+                            </tr>
+                        </table>
+
+                        <div id="escape_text">
+                            
+                        </div>
+                    </div>
+                    <div class="col-xs-6">
+                        <table class="table table-bordered table-condensed">
+                            <tr>
+                                <td>
+                                    <div id="d_0_name">char ke -1</div>
+                                    <div>HP : <span id="d_0_hp">0</span>%</div>
+                                </td>
+                                <td>
+                                    <div id="d_1_name">char ke -2</div>
+                                    <div>HP : <span id="d_1_hp">0</span>%</div>
+                                </td>
+                                <td>
+                                    <div id="d_2_name">char ke -3</div>
+                                    <div>HP : <span id="d_2_hp">0</span>%</div>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <table class="table table-bordered table-condensed">
+                            <tr>
+                                <td>
+                                    <div id="decor_0_name">Decor1</div>
+                                    <div><span id="decor_0_hp">-</span>%</div>
+                                </td>
+                                <td>
+                                    <div id="decor_1_name">Decor2</div>
+                                    <div><span id="decor_1_hp">-</span>%</div>
+                                </td>
+                                <td>
+                                    <div id="decor_2_name">Decor3</div>
+                                    <div><span id="decor_2_hp">-</span>%</div>
+                                </td>
+                                <td>
+                                    <div id="decor_3_name">Decor4</div>
+                                    <div><span id="decor_3_hp">-</span>%</div>
+                                </td>
+                                <td>
+                                    <div id="decor_4_name">Decor5</div>
+                                    <div><span id="decor_4_hp">-</span>%</div>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <table>
+                            <tr>
+                                <td>Gunung Emas <span id="mgold_hp">100</span>%</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <hr />
+
+            <table class="table table-bordered table-condensed">
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Nama</th>
+                        <th>Speed</th>
+                        <th>Peran</th>
+                        <th>HP</th>
+                        <th>Damage</th>
+                        <th>Rarity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr ng-repeat="char in Chars">
+                        <td>{{char.id}}</td>
+                        <td>{{char.name}}</td>
+                        <td>{{char.speed}}</td>
+                        <td>{{char.attack.peran}}</td>
+                        <td>{{char.attack.hp}}</td>
+                        <td>{{char.attack.damage}}</td>
+                        <td>{{char.type}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <script src="lib/ionic/js/ionic.bundle.min.js"></script>
+        <script src="lib/jquery.min.js"></script>
+        <script src="script2.js"></script>
+    </body>
+</html>

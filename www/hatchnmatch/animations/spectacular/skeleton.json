@@ -1,0 +1,579 @@
+{
+"skeleton": { "hash": "JjHgls9VUvP2/tIrOkzwX0JDFhA", "spine": "3.5.51", "width": 963.01, "height": 624.9, "images": "" },
+"bones": [
+	{ "name": "root", "y": 87.14 },
+	{ "name": "Body", "parent": "root", "length": 38.92, "rotation": -90, "x": -24.08, "y": 209.48, "scaleX": 0.42, "scaleY": 0.42 },
+	{ "name": "Foot", "parent": "Body", "length": 34.54, "rotation": -1.85, "x": 82.29, "y": -33.36 },
+	{ "name": "FrontLeft", "parent": "Foot", "length": 35.93, "rotation": 21.8, "x": -52.06, "y": 154.57 },
+	{ "name": "FrontRight", "parent": "Foot", "length": 32.32, "rotation": -26.57, "x": -16.16, "y": -196.98 },
+	{ "name": "Head", "parent": "Body", "length": 35.47, "rotation": -93.99, "x": -16.16, "y": -96.39 },
+	{ "name": "MainBody", "parent": "Body", "length": 57.31, "rotation": -1.97, "x": -20.84, "y": 21.77 },
+	{ "name": "RearLeft", "parent": "Foot", "length": 37.54, "rotation": 27.86, "x": -10.04, "y": 192.7 },
+	{ "name": "RearRight", "parent": "Foot", "length": 33.08, "rotation": -23.07, "x": -15.06, "y": 1.39 },
+	{ "name": "Smoke", "parent": "Body", "length": 71.58, "x": -266.23, "y": 88.78 },
+	{ "name": "bone", "parent": "root", "x": -15.83, "y": 523.95 },
+	{ "name": "bone2", "parent": "bone", "length": 108.42, "rotation": -92.08 }
+],
+"slots": [
+	{ "name": "GREAT FONT2", "bone": "bone2", "attachment": "GREAT FONT" },
+	{ "name": "GREAT FONT", "bone": "root" },
+	{ "name": "RearRight1", "bone": "RearRight", "attachment": "RearRight2" },
+	{ "name": "RearLeft1", "bone": "RearLeft", "attachment": "RearLeft2" },
+	{ "name": "FrontRight1", "bone": "FrontRight", "attachment": "FrontRight1" },
+	{ "name": "Body", "bone": "MainBody", "attachment": "Body" },
+	{ "name": "FrontLeft1", "bone": "FrontLeft", "attachment": "FrontLeft1" },
+	{ "name": "Head1", "bone": "Head", "attachment": "Head1" },
+	{ "name": "Smoke", "bone": "Smoke" },
+	{ "name": "a", "bone": "Smoke" },
+	{ "name": "Smoke2", "bone": "Smoke" },
+	{ "name": "d", "bone": "Smoke" },
+	{ "name": "e", "bone": "Smoke" },
+	{ "name": "Smoke3", "bone": "Smoke" },
+	{ "name": "fire_1", "bone": "Smoke" },
+	{ "name": "fire_2", "bone": "Smoke" },
+	{ "name": "fire_3", "bone": "Smoke" },
+	{ "name": "fire_4", "bone": "Smoke" },
+	{ "name": "fire_5", "bone": "Smoke" },
+	{ "name": "fire_6", "bone": "Smoke" },
+	{ "name": "fire_a", "bone": "Smoke" },
+	{ "name": "fire_b", "bone": "Smoke" },
+	{ "name": "a2", "bone": "Smoke" },
+	{ "name": "Smoke4", "bone": "Smoke" },
+	{ "name": "b", "bone": "root" },
+	{ "name": "Smoke5", "bone": "Smoke" },
+	{ "name": "c", "bone": "root" },
+	{ "name": "d2", "bone": "Smoke" },
+	{ "name": "Smoke6", "bone": "Smoke" },
+	{ "name": "e2", "bone": "root" },
+	{ "name": "Smoke7", "bone": "Smoke" },
+	{ "name": "1", "bone": "root" },
+	{ "name": "Smoke8", "bone": "Smoke" },
+	{ "name": "fire_a2", "bone": "root" },
+	{ "name": "Smoke9", "bone": "Smoke" },
+	{ "name": "fire_b2", "bone": "root" },
+	{ "name": "Smoke10", "bone": "Smoke" },
+	{ "name": "fires_1", "bone": "root" },
+	{ "name": "Smoke11", "bone": "Smoke" },
+	{ "name": "fires_2", "bone": "root" },
+	{ "name": "fires_3", "bone": "Smoke" },
+	{ "name": "fires_4", "bone": "Smoke" },
+	{ "name": "Smoke12", "bone": "Smoke" },
+	{ "name": "fires_5", "bone": "root" },
+	{ "name": "fires_6", "bone": "Smoke", "attachment": "fires_6" }
+],
+"skins": {
+	"default": {
+		"Body": {
+			"Body": { "x": -9.57, "y": -54.31, "rotation": 91.97, "width": 512, "height": 391 }
+		},
+		"FrontLeft1": {
+			"FrontLeft1": { "x": 133.82, "y": -16.5, "rotation": 70.05, "width": 274, "height": 284 },
+			"FrontLeft2": { "x": 91.37, "y": -42.45, "rotation": 70.05, "width": 288, "height": 199 },
+			"FrontLeft3": { "x": 113.71, "y": -66.29, "rotation": 70.05, "width": 278, "height": 253 }
+		},
+		"FrontRight1": {
+			"FrontRight1": { "x": 108.59, "y": 17.98, "rotation": 118.42, "width": 195, "height": 255 },
+			"FrontRight2": { "x": 117.5, "y": -3.64, "rotation": 118.42, "width": 336, "height": 214 },
+			"FrontRight3": { "x": 122.86, "y": 15.7, "rotation": 118.42, "width": 304, "height": 239 }
+		},
+		"GREAT FONT2": {
+			"GREAT FONT": { "x": 5.08, "y": 27.27, "scaleX": 0.822, "scaleY": 0.822, "rotation": 92.08, "width": 956, "height": 161 }
+		},
+		"Head1": {
+			"Head1": { "x": 85.12, "y": 66.58, "rotation": -176.01, "width": 242, "height": 293 },
+			"Head2": { "x": 2.27, "y": -45.77, "rotation": -176.01, "width": 283, "height": 232 },
+			"Head3": { "x": 85.12, "y": 66.62, "rotation": -176.01, "width": 242, "height": 293 },
+			"Head4": { "x": 2.27, "y": -45.72, "rotation": -176.01, "width": 283, "height": 232 },
+			"Head5": { "x": 85.12, "y": 66.59, "rotation": -176.01, "width": 242, "height": 293 }
+		},
+		"RearLeft1": {
+			"RearLeft1": { "x": 47.7, "y": -80.47, "rotation": 64, "width": 96, "height": 82 },
+			"RearLeft2": { "x": 70.04, "y": 8.77, "rotation": 64, "width": 137, "height": 175 },
+			"RearLeft3": { "x": 28.34, "y": -0.66, "rotation": 64, "width": 103, "height": 177 }
+		},
+		"RearRight1": {
+			"RearRight1": { "x": 121.07, "y": -4.71, "rotation": 114.92, "width": 98, "height": 77 },
+			"RearRight2": { "x": 67.79, "y": -4.58, "rotation": 114.92, "width": 137, "height": 175 },
+			"RearRight3": { "x": 95.1, "y": 6.71, "rotation": 114.92, "width": 170, "height": 140 }
+		},
+		"Smoke": {
+			"Smoke_1": { "x": 22.44, "y": -23.41, "scaleX": 0.941, "scaleY": 0.951, "rotation": 90, "width": 691, "height": 311 },
+			"Smoke_2": { "x": -12.83, "y": 6.69, "rotation": 90, "width": 1041, "height": 349 },
+			"Smoke_3": { "x": -129.73, "y": 31.53, "rotation": 90, "width": 1060, "height": 600 },
+			"Smoke_4": { "x": -106.44, "y": 13.6, "rotation": 90, "width": 1075, "height": 592 },
+			"Smoke_5": { "x": -101.29, "y": 8.22, "rotation": 90, "width": 1050, "height": 595 },
+			"Smoke_6": { "x": -51.54, "y": 8.22, "rotation": 90, "width": 1048, "height": 482 }
+		},
+		"Smoke10": {
+			"fires_1": { "x": -360.07, "y": -740.35, "scaleX": 1.221, "scaleY": 1.221, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"Smoke11": {
+			"fires_2": { "x": -357.63, "y": -742.79, "scaleX": 1.401, "scaleY": 1.401, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"Smoke12": {
+			"fires_5": { "x": -352.75, "y": -740.35, "scaleX": 2.203, "scaleY": 2.203, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"Smoke2": {
+			"c": { "x": -103.61, "y": 146.98, "rotation": 56.33, "width": 236, "height": 264 }
+		},
+		"Smoke3": {
+			"1": { "x": -188.94, "y": 247.87, "scaleX": 0.408, "scaleY": 0.384, "rotation": 90, "width": 236, "height": 246 }
+		},
+		"Smoke4": {
+			"b": { "x": -87.51, "y": -460.34, "rotation": 148.41, "width": 236, "height": 264 }
+		},
+		"Smoke5": {
+			"c": { "x": -196.6, "y": -576.95, "rotation": 150.81, "width": 236, "height": 264 }
+		},
+		"Smoke6": {
+			"e": { "x": -364.81, "y": -760.91, "rotation": 149.85, "width": 236, "height": 264 }
+		},
+		"Smoke7": {
+			"1": { "x": -372.49, "y": -768.98, "scaleX": 1.373, "scaleY": 1.373, "rotation": 90, "width": 236, "height": 246 }
+		},
+		"Smoke8": {
+			"fire_a": { "x": -350.31, "y": -742.79, "scaleX": 1.319, "scaleY": 1.319, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"Smoke9": {
+			"fire_b": { "x": -367.39, "y": -737.91, "scaleX": 1.2, "scaleY": 1.2, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"a": {
+			"a": { "x": 44.49, "y": 56.35, "rotation": 55.14, "width": 236, "height": 264 },
+			"b": { "x": -36.15, "y": 83.05, "rotation": 58.8, "width": 236, "height": 264 }
+		},
+		"a2": {
+			"a": { "x": -14.42, "y": -356.25, "rotation": 144.78, "width": 236, "height": 264 }
+		},
+		"d": {
+			"d": { "x": -120.87, "y": 175.95, "rotation": 52.36, "width": 236, "height": 264 }
+		},
+		"d2": {
+			"d": { "x": -288.98, "y": -669.3, "rotation": 153.92, "width": 236, "height": 264 }
+		},
+		"e": {
+			"e": { "x": -167.47, "y": 243.36, "rotation": 53.08, "width": 236, "height": 264 }
+		},
+		"fire_1": {
+			"fire_1": { "x": -181.03, "y": 232.46, "scaleX": 0.8, "scaleY": 0.8, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_2": {
+			"fire_2": { "x": -170.75, "y": 232.46, "scaleX": 0.982, "scaleY": 0.982, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_3": {
+			"fire_3": { "x": -164.84, "y": 240.45, "scaleX": 1.267, "scaleY": 1.267, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_4": {
+			"fire_4": { "x": -155.25, "y": 239.58, "scaleX": 1.313, "scaleY": 1.313, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_5": {
+			"fire_5": { "x": -162.92, "y": 243.42, "scaleX": 1.327, "scaleY": 1.327, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_6": {
+			"fire_6": { "x": -147.59, "y": 260.67, "scaleX": 1.646, "scaleY": 1.646, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_a": {
+			"fire_a": { "x": -179.28, "y": 238.89, "scaleX": 0.679, "scaleY": 0.679, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fire_b": {
+			"fire_b": { "x": -181.03, "y": 246.86, "scaleX": 0.783, "scaleY": 0.783, "rotation": 90, "width": 482, "height": 488 }
+		},
+		"fires_3": {
+			"fires_3": { "x": -335.66, "y": -752.55, "scaleX": 1.569, "scaleY": 1.569, "width": 482, "height": 488 }
+		},
+		"fires_4": {
+			"fires_4": { "x": -350.31, "y": -762.32, "scaleX": 1.847, "scaleY": 1.847, "width": 482, "height": 488 }
+		},
+		"fires_6": {
+			"fires_6": { "x": -330.78, "y": -772.08, "scaleX": 2.416, "scaleY": 2.416, "width": 482, "height": 488 }
+		}
+	}
+},
+"animations": {
+	"animasi_hnm": {
+		"slots": {
+			"FrontLeft1": {
+				"attachment": [
+					{ "time": 0, "name": "FrontLeft1" }
+				]
+			},
+			"Head1": {
+				"attachment": [
+					{ "time": 0, "name": "Head1" },
+					{ "time": 0.2667, "name": "Head4" },
+					{ "time": 1.3, "name": "Head4" },
+					{ "time": 2.5333, "name": "Head4" },
+					{ "time": 2.9333, "name": "Head4" },
+					{ "time": 3.3333, "name": "Head4" }
+				]
+			},
+			"Smoke": {
+				"attachment": [
+					{ "time": 0, "name": "Smoke_1" },
+					{ "time": 0.2667, "name": "Smoke_1" },
+					{ "time": 0.3333, "name": "Smoke_2" },
+					{ "time": 0.4, "name": null },
+					{ "time": 0.4667, "name": null },
+					{ "time": 0.5333, "name": "Smoke_5" },
+					{ "time": 0.6, "name": "Smoke_6" },
+					{ "time": 0.6667, "name": null },
+					{ "time": 0.9, "name": "Smoke_1" },
+					{ "time": 0.9667, "name": "Smoke_2" },
+					{ "time": 1.0333, "name": "Smoke_3" },
+					{ "time": 1.1, "name": "Smoke_4" },
+					{ "time": 1.1667, "name": "Smoke_5" },
+					{ "time": 1.2333, "name": "Smoke_6" },
+					{ "time": 1.3, "name": "Smoke_1" },
+					{ "time": 1.4333, "name": null },
+					{ "time": 1.5, "name": null },
+					{ "time": 1.5667, "name": "Smoke_5" },
+					{ "time": 1.6333, "name": "Smoke_6" },
+					{ "time": 1.7, "name": null },
+					{ "time": 1.9333, "name": "Smoke_1" },
+					{ "time": 2, "name": "Smoke_2" },
+					{ "time": 2.0667, "name": "Smoke_3" },
+					{ "time": 2.1333, "name": "Smoke_4" },
+					{ "time": 2.2, "name": "Smoke_5" },
+					{ "time": 2.2667, "name": "Smoke_6" },
+					{ "time": 2.3333, "name": "Smoke_1" },
+					{ "time": 2.6667, "name": "Smoke_1" },
+					{ "time": 2.9333, "name": "Smoke_1" },
+					{ "time": 3, "name": "Smoke_2" },
+					{ "time": 3.0667, "name": null },
+					{ "time": 3.1333, "name": null },
+					{ "time": 3.2, "name": "Smoke_5" },
+					{ "time": 3.2667, "name": "Smoke_6" },
+					{ "time": 3.3333, "name": null }
+				]
+			},
+			"Smoke2": {
+				"attachment": [
+					{ "time": 0.1333, "name": "c" },
+					{ "time": 0.1667, "name": null },
+					{ "time": 2.8, "name": "c" },
+					{ "time": 2.8333, "name": null }
+				]
+			},
+			"Smoke3": {
+				"attachment": [
+					{ "time": 0.3333, "name": "1" },
+					{ "time": 0.4, "name": null },
+					{ "time": 1.4333, "name": null },
+					{ "time": 3, "name": "1" },
+					{ "time": 3.0667, "name": null }
+				]
+			},
+			"Smoke4": {
+				"attachment": [
+					{ "time": 0.0667, "name": "b" },
+					{ "time": 0.1333, "name": null },
+					{ "time": 2.7333, "name": "b" },
+					{ "time": 2.8, "name": null }
+				]
+			},
+			"Smoke5": {
+				"attachment": [
+					{ "time": 0.1333, "name": "c" },
+					{ "time": 0.1667, "name": null },
+					{ "time": 2.8, "name": "c" },
+					{ "time": 2.8333, "name": null }
+				]
+			},
+			"Smoke6": {
+				"attachment": [
+					{ "time": 0.2, "name": "e" },
+					{ "time": 0.4667, "name": null },
+					{ "time": 1.5, "name": null },
+					{ "time": 2.8667, "name": "e" },
+					{ "time": 3.1333, "name": null }
+				]
+			},
+			"Smoke7": {
+				"attachment": [
+					{ "time": 0.3333, "name": "1" },
+					{ "time": 0.4667, "name": null },
+					{ "time": 1.5, "name": null },
+					{ "time": 3, "name": "1" },
+					{ "time": 3.1333, "name": null }
+				]
+			},
+			"Smoke8": {
+				"attachment": [
+					{ "time": 0.4, "name": "fire_a" },
+					{ "time": 0.4667, "name": null },
+					{ "time": 1.4333, "name": "fire_a" },
+					{ "time": 1.5, "name": null },
+					{ "time": 3.0667, "name": "fire_a" },
+					{ "time": 3.1333, "name": null },
+					{ "time": 4.1, "name": "fire_a" }
+				]
+			},
+			"Smoke9": {
+				"attachment": [
+					{ "time": 0.4667, "name": "fire_b" },
+					{ "time": 0.5667, "name": null },
+					{ "time": 1.5, "name": "fire_b" },
+					{ "time": 1.6, "name": null },
+					{ "time": 3.1333, "name": "fire_b" },
+					{ "time": 3.2333, "name": null }
+				]
+			},
+			"Smoke10": {
+				"attachment": [
+					{ "time": 0.5667, "name": "fires_1" },
+					{ "time": 0.6667, "name": null },
+					{ "time": 1.6, "name": "fires_1" },
+					{ "time": 1.7, "name": null },
+					{ "time": 3.2333, "name": "fires_1" },
+					{ "time": 3.3333, "name": null }
+				]
+			},
+			"Smoke11": {
+				"attachment": [
+					{ "time": 0.6667, "name": "fires_2" },
+					{ "time": 0.7667, "name": null },
+					{ "time": 1.7, "name": "fires_2" },
+					{ "time": 1.8, "name": null },
+					{ "time": 3.3333, "name": "fires_2" },
+					{ "time": 3.4333, "name": null }
+				]
+			},
+			"Smoke12": {
+				"attachment": [
+					{ "time": 0.9667, "name": "fires_5" },
+					{ "time": 1.0667, "name": null },
+					{ "time": 2, "name": "fires_5" },
+					{ "time": 2.1, "name": null },
+					{ "time": 3.6333, "name": "fires_5" },
+					{ "time": 3.7333, "name": null }
+				]
+			},
+			"a": {
+				"attachment": [
+					{ "time": 0, "name": "a" },
+					{ "time": 0.0667, "name": "b" },
+					{ "time": 0.1333, "name": null },
+					{ "time": 2.6667, "name": "a" },
+					{ "time": 2.7333, "name": "b" },
+					{ "time": 2.8, "name": null }
+				]
+			},
+			"a2": {
+				"attachment": [
+					{ "time": 0, "name": "a" },
+					{ "time": 0.0667, "name": null },
+					{ "time": 2.6667, "name": "a" },
+					{ "time": 2.7333, "name": null }
+				]
+			},
+			"d": {
+				"attachment": [
+					{ "time": 0.1667, "name": "d" },
+					{ "time": 0.2, "name": null },
+					{ "time": 2.8333, "name": "d" },
+					{ "time": 2.8667, "name": null }
+				]
+			},
+			"d2": {
+				"attachment": [
+					{ "time": 0.1667, "name": "d" },
+					{ "time": 0.2, "name": null },
+					{ "time": 2.8333, "name": "d" },
+					{ "time": 2.8667, "name": null }
+				]
+			},
+			"e": {
+				"attachment": [
+					{ "time": 0.1667, "name": "e" },
+					{ "time": 0.3333, "name": null },
+					{ "time": 2.8333, "name": "e" },
+					{ "time": 3, "name": null }
+				]
+			},
+			"fire_1": {
+				"attachment": [
+					{ "time": 0.5667, "name": "fire_1" },
+					{ "time": 0.6667, "name": null },
+					{ "time": 1.6, "name": "fire_1" },
+					{ "time": 1.7, "name": null },
+					{ "time": 3.2333, "name": "fire_1" },
+					{ "time": 3.3333, "name": null }
+				]
+			},
+			"fire_2": {
+				"attachment": [
+					{ "time": 0.6667, "name": "fire_2" },
+					{ "time": 0.7667, "name": null },
+					{ "time": 1.7, "name": "fire_2" },
+					{ "time": 1.8, "name": null },
+					{ "time": 3.3333, "name": "fire_2" },
+					{ "time": 3.4333, "name": null }
+				]
+			},
+			"fire_3": {
+				"attachment": [
+					{ "time": 0.7667, "name": "fire_3" },
+					{ "time": 0.8667, "name": null },
+					{ "time": 1.8, "name": "fire_3" },
+					{ "time": 1.9, "name": null },
+					{ "time": 3.4333, "name": "fire_3" },
+					{ "time": 3.5333, "name": null }
+				]
+			},
+			"fire_4": {
+				"attachment": [
+					{ "time": 0.8667, "name": "fire_4" },
+					{ "time": 0.9667, "name": null },
+					{ "time": 1.9, "name": "fire_4" },
+					{ "time": 2, "name": null },
+					{ "time": 3.5333, "name": "fire_4" },
+					{ "time": 3.6333, "name": null }
+				]
+			},
+			"fire_5": {
+				"attachment": [
+					{ "time": 0.9667, "name": "fire_5" },
+					{ "time": 1.0667, "name": null },
+					{ "time": 2, "name": "fire_5" },
+					{ "time": 2.1, "name": null },
+					{ "time": 3.6333, "name": "fire_5" },
+					{ "time": 3.7333, "name": null }
+				]
+			},
+			"fire_6": {
+				"attachment": [
+					{ "time": 0, "name": "fire_6" },
+					{ "time": 0.2, "name": null },
+					{ "time": 1.0667, "name": "fire_6" },
+					{ "time": 2.1, "name": "fire_6" },
+					{ "time": 2.6667, "name": "fire_6" },
+					{ "time": 2.8667, "name": null }
+				]
+			},
+			"fire_a": {
+				"attachment": [
+					{ "time": 0.4, "name": "fire_a" },
+					{ "time": 0.4667, "name": null },
+					{ "time": 1.4333, "name": "fire_a" },
+					{ "time": 1.5, "name": null },
+					{ "time": 3.0667, "name": "fire_a" },
+					{ "time": 3.1333, "name": null }
+				]
+			},
+			"fire_b": {
+				"attachment": [
+					{ "time": 0.4, "name": null },
+					{ "time": 0.4667, "name": "fire_b" },
+					{ "time": 0.5667, "name": null },
+					{ "time": 1.4333, "name": null },
+					{ "time": 1.5, "name": "fire_b" },
+					{ "time": 1.6, "name": null },
+					{ "time": 3.0667, "name": null },
+					{ "time": 3.1333, "name": "fire_b" },
+					{ "time": 3.2333, "name": null }
+				]
+			},
+			"fires_3": {
+				"attachment": [
+					{ "time": 0.7667, "name": "fires_3" },
+					{ "time": 0.8667, "name": null },
+					{ "time": 1.8, "name": "fires_3" },
+					{ "time": 1.9, "name": null },
+					{ "time": 3.4333, "name": "fires_3" },
+					{ "time": 3.5333, "name": null }
+				]
+			},
+			"fires_4": {
+				"attachment": [
+					{ "time": 0.8667, "name": "fires_4" },
+					{ "time": 0.9667, "name": null },
+					{ "time": 1.9, "name": "fires_4" },
+					{ "time": 2, "name": null },
+					{ "time": 3.5333, "name": "fires_4" },
+					{ "time": 3.6333, "name": null }
+				]
+			},
+			"fires_6": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 1.0667, "name": "fires_6" },
+					{ "time": 1.1, "name": null },
+					{ "time": 2.1, "name": "fires_6" },
+					{ "time": 2.1333, "name": null },
+					{ "time": 2.6667, "name": null },
+					{ "time": 3.7333, "name": "fires_6" },
+					{ "time": 3.7667, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"Head": {
+				"rotate": [
+					{ "time": 0.2667, "angle": 360 },
+					{ "time": 0.3667, "angle": -8.9 },
+					{ "time": 0.4667, "angle": 360 },
+					{ "time": 0.5667, "angle": -8.9 },
+					{ "time": 0.6667, "angle": 360 },
+					{ "time": 0.7667, "angle": -8.9 },
+					{ "time": 0.8667, "angle": 360 },
+					{ "time": 0.9667, "angle": -8.9 },
+					{ "time": 1.0667, "angle": 360, "curve": "stepped" },
+					{ "time": 1.3, "angle": 360 },
+					{ "time": 1.4, "angle": -8.9 },
+					{ "time": 1.5, "angle": 360 },
+					{ "time": 1.6, "angle": -8.9 },
+					{ "time": 1.7, "angle": 360 },
+					{ "time": 1.8, "angle": -8.9 },
+					{ "time": 1.9, "angle": 360 },
+					{ "time": 2, "angle": -8.9 },
+					{ "time": 2.1, "angle": 360, "curve": "stepped" },
+					{ "time": 2.5333, "angle": 360 },
+					{ "time": 2.6333, "angle": -8.9 },
+					{ "time": 2.7333, "angle": 360 },
+					{ "time": 2.8333, "angle": -8.9 },
+					{ "time": 2.9333, "angle": 360 },
+					{ "time": 3.0333, "angle": -8.9 },
+					{ "time": 3.1333, "angle": 360 },
+					{ "time": 3.2333, "angle": -8.9 },
+					{ "time": 3.3333, "angle": 360 },
+					{ "time": 3.4333, "angle": -8.9 },
+					{ "time": 3.5333, "angle": 360 },
+					{ "time": 3.6333, "angle": -8.9 },
+					{ "time": 3.7333, "angle": 360 },
+					{ "time": 3.8333, "angle": -8.9 },
+					{ "time": 3.9333, "angle": 360 },
+					{ "time": 4.0333, "angle": -8.9 },
+					{ "time": 4.1333, "angle": 360 }
+				]
+			},
+			"bone": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -305.95 },
+					{ "time": 0.1667, "x": 0, "y": -122.33 },
+					{ "time": 0.3333, "x": 0, "y": -98.67 },
+					{ "time": 0.5, "x": 0, "y": -50.98 },
+					{ "time": 0.7667, "x": 0, "y": -110.29 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.169, "y": 0.629 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1.099 },
+					{ "time": 0.7667, "x": 1, "y": 0.882, "curve": "stepped" },
+					{ "time": 0.9333, "x": 1, "y": 0.882 },
+					{ "time": 1.0333, "x": 1.139, "y": 1.018 },
+					{ "time": 1.2, "x": 1, "y": 0.882 },
+					{ "time": 1.4333, "x": 1.139, "y": 1.018 },
+					{ "time": 1.6, "x": 1, "y": 0.882 },
+					{ "time": 1.9, "x": 1.139, "y": 1.018 },
+					{ "time": 2.0667, "x": 1, "y": 0.882 },
+					{ "time": 2.3, "x": 1.139, "y": 1.018 },
+					{ "time": 2.4667, "x": 1, "y": 0.882 },
+					{ "time": 2.8333, "x": 1.139, "y": 1.018 },
+					{ "time": 3, "x": 1, "y": 0.882 },
+					{ "time": 3.2333, "x": 1.139, "y": 1.018 },
+					{ "time": 3.4, "x": 1, "y": 0.882 }
+				]
+			}
+		}
+	}
+}
+}

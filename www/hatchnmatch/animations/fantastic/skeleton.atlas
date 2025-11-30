@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 763,763
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Action1
+  rotate: false
+  xy: 2, 51
+  size: 193, 225
+  orig: 193, 225
+  offset: 0, 0
+  index: -1
+Action2
+  rotate: false
+  xy: 399, 536
+  size: 185, 225
+  orig: 185, 225
+  offset: 0, 0
+  index: -1
+Action3
+  rotate: false
+  xy: 399, 307
+  size: 119, 224
+  orig: 119, 224
+  offset: 0, 0
+  index: -1
+Action4
+  rotate: false
+  xy: 200, 51
+  size: 193, 225
+  orig: 193, 225
+  offset: 0, 0
+  index: -1
+Action5
+  rotate: true
+  xy: 523, 412
+  size: 119, 224
+  orig: 119, 224
+  offset: 0, 0
+  index: -1
+Action6
+  rotate: false
+  xy: 398, 51
+  size: 186, 225
+  orig: 186, 225
+  offset: 0, 0
+  index: -1
+Action7
+  rotate: true
+  xy: 589, 163
+  size: 113, 147
+  orig: 113, 147
+  offset: 0, 0
+  index: -1
+Action8
+  rotate: false
+  xy: 589, 11
+  size: 113, 147
+  orig: 113, 147
+  offset: 0, 0
+  index: -1
+Action9
+  rotate: true
+  xy: 589, 648
+  size: 113, 162
+  orig: 113, 162
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 523, 281
+  size: 126, 200
+  orig: 126, 200
+  offset: 0, 0
+  index: -1
+FANTASTIC
+  rotate: false
+  xy: 2, 2
+  size: 221, 44
+  orig: 232, 48
+  offset: 5, 2
+  index: -1
+Face1
+  rotate: true
+  xy: 680, 547
+  size: 96, 78
+  orig: 96, 78
+  offset: 0, 0
+  index: -1
+Face2
+  rotate: true
+  xy: 589, 539
+  size: 104, 86
+  orig: 104, 86
+  offset: 0, 0
+  index: -1
+LeftEar
+  rotate: true
+  xy: 228, 8
+  size: 38, 82
+  orig: 38, 82
+  offset: 0, 0
+  index: -1
+LeftFoot
+  rotate: true
+  xy: 399, 283
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+RightEar
+  rotate: true
+  xy: 315, 11
+  size: 35, 68
+  orig: 35, 68
+  offset: 0, 0
+  index: -1
+RightFoot
+  rotate: false
+  xy: 728, 384
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 388, 13
+  size: 27, 33
+  orig: 27, 33
+  offset: 0, 0
+  index: -1
+oranament
+  rotate: false
+  xy: 2, 281
+  size: 392, 480
+  orig: 392, 480
+  offset: 0, 0
+  index: -1

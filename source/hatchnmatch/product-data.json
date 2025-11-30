@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "name": "2x-score",
+        "description": "Double the score.",
+        "price": 8,
+        "infoImage": "assets/icon-help-2xscore.png",
+        "val": 6
+    }, {
+        "id": 2,
+        "name": "Eliminate one char",
+        "description": "Eliminate selected character \n with five other characters.",
+        "price": 8,
+        "infoImage": "assets/icon-help-eliminatestarkad.png",
+        "val": 1
+    }, {
+        "id": 3,
+        "name": "Reset",
+        "description": "Randomize the rubic to \n default arrangement.",
+        "price": 5,
+        "infoImage": "assets/icon-help-reset.png",
+        "val": 8
+    }, {
+        "id": 4,
+        "name": "Dynamite",
+        "description": "Destroy a round selected character.",
+        "price": 5,
+        "infoImage": "assets/icon-help-dynamite.png",
+        "val": 10
+    }, {
+        "id": 5,
+        "name": "Swap",
+        "description": "Swap targeted character's position",
+        "price": "5 diamond",
+        "infoImage": "assets/icon-help-swap.png",
+        "val": 7
+    }, {
+        "id": 6,
+        "name": "clear one char",
+        "description": "Destroy all similiar character \n in one rubic's side",
+        "price": "8 diamond",
+        "infoImage": "assets/icon-help-clearonecolor.png",
+        "val": 4
+    }, {
+        "id": 7,
+        "name": "moves",
+        "description": "Menambah 10 moves seharga 5 diamond",
+        "price": "5 diamond",
+        "infoImage": "",
+        "val": 0
+    }, {
+        "id": 8,
+        "name": "energy",
+        "description": "Menambah satu energi seharga 5 diamond",
+        "price": "5 diamond",
+        "infoImage": "energy-fill.png",
+        "val": 0
+    }
+]

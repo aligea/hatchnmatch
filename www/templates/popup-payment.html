@@ -1,0 +1,56 @@
+<style>
+    .popup-body{ border-bottom-left-radius:1em;border-bottom-right-radius:1em;font-family:inherit;}
+    div.button { border-radius:5px;}
+    button.ok-button, button.cancel-button{
+        line-height:unset;
+    }
+    button.ok-button[disabled]{
+        opacity:0.6;
+        animation:none;
+    }
+    button.ok-button[disabled]:hover,
+    button.ok-button[disabled]:hover{
+        animation:none;
+        transform:none;
+    }
+
+    #thisHelpIsland .title {
+        font-weight: bold;
+        font-size: 12px;
+    }
+
+    #thisHelpIsland table td {
+        text-align:left;
+        font-size:9px;
+    }
+    .masterpiece .col {
+        text-align: left;
+        font-size:9px;  
+    }
+    .recruit-enable{
+        border:1px solid #6ab6bb;padding: 1px 2px;border-radius:5px;
+        background-color: #6ab6bb;
+        color: #fff;
+    }
+    .recruit-disable{
+        border:1px solid #cecece;padding: 1px 2px;border-radius:5px;
+        color: #cecece;
+    }
+</style>
+
+<div style="padding: 0 5%;font-size: 10px;">
+
+    <div>
+        <ul>
+            <li ng-repeat="chan in paymentChannels">
+                <a class="clickable" ng-click="paymentBy(chan.id)">
+                    <img ng-src="{{chan.img}}" style="max-width: 100%;" />
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div style="text-align: center;margin-top: 20px;">
+        <button class="button button-energized" ng-click="paymentMethod.close()" >Maybe Later</button>
+    </div>
+</div>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Simulasi Attack</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link href="lib/bootstrap/dist/css/bootstrap.min.css" type="text/css" rel="stylesheet" />
+        <style>
+            .input{
+                width: 50px;
+            }
+            table td {
+
+                padding-right: 5px;
+            }
+        </style>
+    </head>
+    <body ng-app="gamesapp">
+
+        <div class="container" ng-controller="Controller">
+            <div class="row">
+                <div class="col-xs-4" >
+                    <div class="text-info">
+                        Attacker
+                    </div>
+                    <table>
+                        <tr>
+                            <td><input type="text" class="input" ng-model="form.attacker[0]"></td>
+                            <td><input type="text" class="input" ng-model="form.attacker[1]"></td>
+                            <td><input type="text" class="input" ng-model="form.attacker[2]"></td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="col-xs-2 text-center">
+                    
+                  
+                    <div>
+                        Detik <br>
+                        
+                        <input type="text" class="input" ng-model="form.duration">
+                    </div>
+                      <br>
+                    
+                    <button type="button" class="btn btn-primary" ng-click="fight()">Fight !</button>
+                </div>
+
+                <div class="col-xs-6">
+                    <div class="text-info">
+                        Defender
+                    </div>
+
+                    <table>
+                        <tr>
+                            <td><input type="text" class="input" ng-model="form.defender[0]"></td>
+                            <td><input type="text" class="input" ng-model="form.defender[1]"></td>
+                            <td><input type="text" class="input" ng-model="form.defender[2]"></td>
+                        </tr>
+                    </table>
+                
+                    <table>
+                        <tr>
+                            <td>
+                                <div>Jumlah decor</div>
+                                <input type="text" class="input" ng-model="form.totalDecor">
+                            </td>
+                            <td>
+                                <div>Decor HP</div>
+                                <input type="text" class="input" ng-model="form.decorHp">
+                            </td>
+                            <td>
+                                <div>M Gold HP</div>
+                                <input type="text" class="input" ng-model="form.mgoldHp">
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <table class="table table-bordered table-condensed">
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Nama</th>
+                        <th>Speed</th>
+                        <th>Peran</th>
+                        <th>HP</th>
+                        <th>Damage</th>
+                        <th>Rarity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr ng-repeat="char in Chars">
+                        <td>{{char.id}}</td>
+                        <td>{{char.name}}</td>
+                        <td>{{char.speed}}</td>
+                        <td>{{char.attack.peran}}</td>
+                        <td>{{char.attack.hp}}</td>
+                        <td>{{char.attack.damage}}</td>
+                        <td>{{char.type}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <script src="lib/ionic/js/ionic.bundle.min.js"></script>
+        <script src="lib/jquery.min.js"></script>
+        <script src="script1.js"></script>
+    </body>
+</html>

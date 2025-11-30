@@ -1,0 +1,219 @@
+{
+"skeleton": { "hash": "Lcn28ugRDKf9ENcc2zvgZt3gMuU", "spine": "3.5.51", "width": 1395.24, "height": 711.12, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "box_gnupi1", "parent": "root", "x": -111.15, "y": 293.97 },
+	{ "name": "bone2", "parent": "box_gnupi1", "length": 31.72, "rotation": -87.95 },
+	{ "name": "box_gnupi2", "parent": "root", "x": -107.75, "y": 177.38 },
+	{ "name": "bone4", "parent": "box_gnupi2", "length": 30.56, "rotation": -90 },
+	{ "name": "box_gnupi3", "parent": "root", "x": -106.62, "y": 55.12 },
+	{ "name": "bone6", "parent": "box_gnupi3", "length": 30.56, "rotation": -90 },
+	{ "name": "panah", "parent": "root", "x": -108.87, "y": 281.45 },
+	{ "name": "bone8", "parent": "panah", "length": 37.76, "rotation": -92.73 },
+	{ "name": "hand", "parent": "root", "x": -52.29, "y": 260.8 },
+	{ "name": "bone10", "parent": "hand", "length": 23.37, "rotation": -92.2 },
+	{ "name": "round", "parent": "root", "x": -100.79, "y": 276.07 },
+	{ "name": "bone12", "parent": "round", "length": 15.37, "rotation": -96.71 },
+	{ "name": "bone13", "parent": "root", "x": -0.21, "y": -0.52 },
+	{ "name": "teks", "parent": "bone13", "x": 148.78, "y": -78.72 },
+	{ "name": "bone15", "parent": "teks", "length": 30.53, "rotation": -90 }
+],
+"slots": [
+	{ "name": "bolong", "bone": "root", "attachment": "bolong" },
+	{ "name": "bolong2", "bone": "root", "attachment": "bolong" },
+	{ "name": "bolong3", "bone": "root", "attachment": "bolong" },
+	{ "name": "eos", "bone": "root", "attachment": "eos" },
+	{ "name": "gnupi4", "bone": "box_gnupi1", "attachment": "gnupi" },
+	{ "name": "gnupi", "bone": "root" },
+	{ "name": "gnupi2", "bone": "box_gnupi2", "attachment": "gnupi" },
+	{ "name": "gnupi3", "bone": "box_gnupi3", "attachment": "gnupi" },
+	{ "name": "kyerith", "bone": "root", "attachment": "kyerith" },
+	{ "name": "orodocus", "bone": "root", "attachment": "orodocus" },
+	{ "name": "starkad", "bone": "root", "attachment": "starkad" },
+	{ "name": "tekst2", "bone": "teks", "attachment": "tekst" },
+	{ "name": "tekst", "bone": "root" },
+	{ "name": "round2", "bone": "round", "attachment": "round" },
+	{ "name": "round", "bone": "root" },
+	{ "name": "panah", "bone": "panah", "attachment": "panah" },
+	{ "name": "Hand2", "bone": "hand", "attachment": "Hand" },
+	{ "name": "Hand", "bone": "root" }
+],
+"skins": {
+	"default": {
+		"Hand2": {
+			"Hand": { "x": -14.1, "y": -7.7, "scaleX": 0.253, "scaleY": 0.253, "width": 267, "height": 205 }
+		},
+		"bolong": {
+			"bolong": { "x": -108.57, "y": 271.43, "width": 112, "height": 112 }
+		},
+		"bolong2": {
+			"bolong": { "x": -108.52, "y": 161.15, "width": 112, "height": 112 }
+		},
+		"bolong3": {
+			"bolong": { "x": -107.92, "y": 51.46, "width": 112, "height": 112 }
+		},
+		"eos": {
+			"eos": { "x": -109.13, "y": 381.16, "width": 112, "height": 112 }
+		},
+		"gnupi2": {
+			"gnupi": { "x": -0.8, "y": -16.33, "width": 112, "height": 112 }
+		},
+		"gnupi3": {
+			"gnupi": { "x": -1.19, "y": -4.46, "width": 112, "height": 112 }
+		},
+		"gnupi4": {
+			"gnupi": { "x": 2.02, "y": -22.81, "width": 112, "height": 112 }
+		},
+		"kyerith": {
+			"kyerith": { "x": 2.38, "y": 50, "width": 112, "height": 112 }
+		},
+		"orodocus": {
+			"orodocus": { "x": 112.84, "y": 50.58, "width": 112, "height": 112 }
+		},
+		"panah": {
+			"panah": { "x": 1.1, "y": -105.72, "width": 94, "height": 265 }
+		},
+		"round2": {
+			"round": { "x": -7.93, "y": -2.7, "scaleX": 0.601, "scaleY": 0.601, "width": 164, "height": 155 }
+		},
+		"starkad": {
+			"starkad": { "x": 223.45, "y": 50.61, "width": 112, "height": 112 }
+		},
+		"tekst2": {
+			"tekst": { "x": -91.2, "y": -43.87, "scaleX": 0.341, "scaleY": 0.341, "width": 4088, "height": 884 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"Hand2": {
+				"color": [
+					{ "time": 2.5667, "color": "ffffffff" },
+					{ "time": 4.6667, "color": "ffffff00" }
+				]
+			},
+			"gnupi2": {
+				"color": [
+					{ "time": 2.5333, "color": "ffffffff" },
+					{ "time": 3.3333, "color": "ffffff00" }
+				]
+			},
+			"gnupi3": {
+				"color": [
+					{ "time": 2.5333, "color": "ffffffff" },
+					{ "time": 3.3333, "color": "ffffff00" }
+				]
+			},
+			"gnupi4": {
+				"color": [
+					{ "time": 2.5451, "color": "ffffffff" },
+					{ "time": 3.6333, "color": "ffffff00" }
+				]
+			},
+			"panah": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.8667, "color": "ffffff00" },
+					{ "time": 2.4, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.5667, "color": "ffffffff" },
+					{ "time": 2.9333, "color": "ffffff00" }
+				]
+			},
+			"round2": {
+				"color": [
+					{ "time": 0, "color": "fffffff8" },
+					{ "time": 0.5, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6333, "color": "ffffff00" },
+					{ "time": 1.0333, "color": "fffffff8" },
+					{ "time": 1.1667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3, "color": "ffffff00" }
+				]
+			},
+			"tekst2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 1.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 4.2, "color": "ffffffff" },
+					{ "time": 5.2, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"teks": {
+				"translate": [
+					{ "time": 0, "x": 4.48, "y": -31.87 }
+				]
+			},
+			"panah": {
+				"translate": [
+					{ "time": 1.8667, "x": 0, "y": -9.39 },
+					{ "time": 2.4, "x": 0, "y": -37.58 },
+					{ "time": 2.7333, "x": 0, "y": -87.23 },
+					{ "time": 2.9333, "x": 0, "y": -128.83 }
+				],
+				"scale": [
+					{ "time": 1.8667, "x": 0.304, "y": 0.202 },
+					{ "time": 2.4, "x": 0.606, "y": 0.582 },
+					{ "time": 2.7333, "x": 0.925, "y": 0.693 }
+				]
+			},
+			"round": {
+				"translate": [
+					{ "time": 0, "x": -2.38, "y": 0, "curve": "stepped" },
+					{ "time": 0.7667, "x": -2.38, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.318, "y": 0.316 },
+					{ "time": 0.1667, "x": 0.848, "y": 0.85 },
+					{ "time": 0.2667, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.35, "y": 1.35 },
+					{ "time": 0.6333, "x": 0.318, "y": 0.316 },
+					{ "time": 0.8333, "x": 0.848, "y": 0.85 },
+					{ "time": 0.9, "x": 1, "y": 1 },
+					{ "time": 1.0333, "x": 1.35, "y": 1.35, "curve": "stepped" },
+					{ "time": 1.3, "x": 1.35, "y": 1.35 }
+				]
+			},
+			"hand": {
+				"rotate": [
+					{ "time": 0, "angle": -24.64 }
+				],
+				"translate": [
+					{ "time": 0, "x": 17.02, "y": -21.49, "curve": "stepped" },
+					{ "time": 1.9667, "x": 17.02, "y": -21.49 },
+					{ "time": 2.2667, "x": 17.56, "y": -101.93 },
+					{ "time": 2.7, "x": 18.36, "y": -241.58 },
+					{ "time": 2.7667, "x": 18.36, "y": -240.24, "curve": "stepped" },
+					{ "time": 5.6333, "x": 18.36, "y": -240.24 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.8, "y": 1.804 },
+					{ "time": 0.2, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4667, "x": 1.8, "y": 1.804 },
+					{ "time": 0.8, "x": 1.5, "y": 1.5 },
+					{ "time": 1.1, "x": 1.8, "y": 1.804 }
+				]
+			},
+			"box_gnupi1": {
+				"scale": [
+					{ "time": 2.5333, "x": 1, "y": 1 },
+					{ "time": 3.2, "x": 1.39, "y": 1.39 }
+				]
+			},
+			"box_gnupi2": {
+				"scale": [
+					{ "time": 2.5333, "x": 1, "y": 1 },
+					{ "time": 3.2, "x": 1.39, "y": 1.39 }
+				]
+			},
+			"box_gnupi3": {
+				"scale": [
+					{ "time": 2.5333, "x": 1, "y": 1 },
+					{ "time": 3.2, "x": 1.39, "y": 1.39 }
+				]
+			}
+		}
+	}
+}
+}

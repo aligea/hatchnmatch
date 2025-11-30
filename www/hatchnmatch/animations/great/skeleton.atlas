@@ -1,0 +1,125 @@
+
+skeleton.png
+size: 295,295
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Back
+  rotate: false
+  xy: 2, 104
+  size: 113, 98
+  orig: 113, 98
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 135, 174
+  size: 112, 70
+  orig: 112, 70
+  offset: 0, 0
+  index: -1
+Ear
+  rotate: true
+  xy: 278, 215
+  size: 29, 15
+  orig: 29, 15
+  offset: 0, 0
+  index: -1
+Face1
+  rotate: false
+  xy: 120, 115
+  size: 89, 54
+  orig: 89, 54
+  offset: 0, 0
+  index: -1
+Face2
+  rotate: true
+  xy: 165, 25
+  size: 85, 51
+  orig: 85, 51
+  offset: 0, 0
+  index: -1
+Face3
+  rotate: true
+  xy: 109, 10
+  size: 89, 51
+  orig: 89, 51
+  offset: 0, 0
+  index: -1
+Face4
+  rotate: false
+  xy: 214, 118
+  size: 72, 51
+  orig: 85, 52
+  offset: 5, 1
+  index: -1
+GREAT FONT
+  rotate: false
+  xy: 135, 249
+  size: 146, 44
+  orig: 157, 48
+  offset: 5, 2
+  index: -1
+Head
+  rotate: false
+  xy: 2, 10
+  size: 102, 89
+  orig: 102, 89
+  offset: 0, 0
+  index: -1
+Leaf
+  rotate: true
+  xy: 252, 182
+  size: 22, 11
+  orig: 22, 11
+  offset: 0, 0
+  index: -1
+LeftFront
+  rotate: false
+  xy: 221, 70
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1
+LeftRear
+  rotate: false
+  xy: 252, 209
+  size: 21, 35
+  orig: 21, 35
+  offset: 0, 0
+  index: -1
+MoveFX
+  rotate: false
+  xy: 2, 207
+  size: 128, 86
+  orig: 128, 86
+  offset: 0, 0
+  index: -1
+RightFront
+  rotate: false
+  xy: 221, 26
+  size: 35, 39
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+RightRear
+  rotate: false
+  xy: 261, 94
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+Seed
+  rotate: true
+  xy: 261, 70
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: true
+  xy: 120, 191
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1

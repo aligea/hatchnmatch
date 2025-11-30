@@ -1,0 +1,15 @@
+{
+	"regionId":1,
+	"totalDefender":3,
+	"defenders":[
+		"slot1": {
+			"pcid": 12345,
+			"role": "batu",
+			"damage": 238,
+			"hp": 34,
+			"lifespan": "May 30 2017 00:00:00"
+		},
+		"slot2": null,
+		"slot3": null
+	]
+}

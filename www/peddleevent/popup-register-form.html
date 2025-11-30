@@ -1,0 +1,46 @@
+﻿<style>
+    .popup-body {
+        background: rgba(255, 255, 255, 0.5);
+        border-bottom-left-radius: 1em;
+        border-bottom-right-radius: 1em;
+        font-size: 10px;
+        padding: 5px;
+        overflow-y: hidden;
+    }
+
+
+
+    .select {
+        text-align:center; 
+        border: 1px solid #FEBB2F; 
+        width: 83%; 
+        height: 4%; 
+        border-radius: 15px; 
+        text-align-last: center; 
+        text-align: center; 
+        -ms-text-align-last: center; 
+        -moz-text-align-last: center; 
+        text-align-last: center;
+        text-transform: uppercase;
+    }
+
+</style>
+<form id="datap" ng-submit="register.submit()" name="myForm" novalidate>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div class="assertive" style="line-height: 1;">Setelah event berakhir, kami (hatch market) akan menghubungi pemenang.</div>
+
+    </div>
+    <div style="position:relative; margin-top:10px;" align="center">
+        <div>PHONE NUMBER :</div>
+        <input type="tel" 
+               name="phonenumber" id="phonenumber" ng-model="register.form.phone" 
+               style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" 
+               maxlength="15" ng-minlength="10" ng-maxlength="15" required  />
+    </div>
+
+
+    <div class="" style="margin-top:20px; margin-bottom: 10px;">
+        <button class="button button-energized button-clear" type="button" ng-click="register.popup.close()">Maybe Later</button>
+        <button class="button button-energized"  type="submit"  ng-disabled="myForm.$invalid">Register, 50 Coin</button>
+    </div>
+</form>

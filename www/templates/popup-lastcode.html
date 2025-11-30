@@ -1,0 +1,41 @@
+<style>
+    .popup-body{ border-bottom-left-radius:1em;border-bottom-right-radius:1em;font-family:inherit;}
+    div.button { border-radius:5px;}
+    button.ok-button, button.cancel-button{
+        line-height:unset;
+    }
+    button.ok-button[disabled]{
+        opacity:0.6;
+        animation:none;
+    }
+    button.ok-button[disabled]:hover,
+    button.ok-button[disabled]:hover{
+        animation:none;
+        transform:none;
+    }
+    #tablecode {
+        width: 100%;
+    }
+    #tablecode td {
+        text-align: left;
+        padding: 1px 2px;
+    }
+    .usethis{
+
+    }
+</style>
+
+<div style="padding: 0 5%;font-size: 10px;">
+    <div class="calm" style="text-align: center;font-size: smaller;line-height: 1;margin-bottom: 10px;">You can hatch these eggcode,<br/> click to use it.</div>
+    <table id="tablecode">
+        <tr ng-repeat="obj in latestCode">
+            <td ng-click="submitLatestCode(obj.code)" width="60%">{{obj.username}}</td>
+            <td ng-click="submitLatestCode(obj.code)">
+                <span class="energized" 
+                      style="font-size: larger;font-weight: bolder;letter-spacing: 1px;">{{obj.code}}</span></td>
+        </tr>
+    </table>
+    <div style="text-align: center;margin-top: 10px;">
+        <button class="button button-energized button-small" ng-click="myPopup.close()" >Maybe Later</button>
+    </div>
+</div>

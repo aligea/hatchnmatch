@@ -1,0 +1,145 @@
+<style>
+.popup-body {
+	background: rgba(255, 255, 255, 0.5);
+	border-bottom-left-radius: 1em;
+	border-bottom-right-radius: 1em;
+	font-size: 10px;
+	padding: 5px;
+}
+#expandIsland {
+	width: 35%;
+	display: inline-block;
+	padding: 1px 5px;
+	background: #FEBB2F;
+	border-radius: 15px;
+	color: #fff;
+	box-shadow: none;
+	border: none;
+	font-size: 100%;
+}
+#expandIsland.activated, #cancelExpandIsland.activated {
+	transform: scale(0.9);
+}
+#cancelExpandIsland {
+	width: 35%;
+	display: inline-block;
+	padding: 5px;
+	color: #FEBB2F;
+}
+.popup-body .col {
+	padding: 1px;
+	border: 1px solid #FEBB2F;
+	display: inline-block;
+	margin: 1px 2px;
+	border-radius: 10px;
+}
+.select {
+	text-align: center;
+	border: 1px solid #FEBB2F;
+	width: 83%;
+	height: 4%;
+	border-radius: 15px;
+	text-align-last: center;
+	text-align: center;
+	-ms-text-align-last: center;
+	-moz-text-align-last: center;
+	text-align-last: center;
+	text-transform: uppercase;
+}
+button.ok-button[disabled] {
+	opacity: 0.6;
+	animation: none;
+}
+</style>
+
+<form id="datamerchant" ng-submit="showConfirmDataMerchandise_ln()" name="myForm" novalidate>
+  <div style="position:relative; margin-top:10px;" align="center">
+    <div>FULL NAME</div>
+    <input type="text" 
+                   id="fullname" 
+                   ng-model="dataUserMerchandise.name" 
+                   style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" 
+                   required />
+  </div>
+  <div style="position:relative; margin-top:10px;" align="center">
+    <div>EMAIL</div>
+    <input type="email" id="useremail" ng-model="dataUserMerchandise.email" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" required/>
+  </div>
+  <div style="position:relative; margin-top:10px;" align="center">
+    <div>MOBILE NUMBER</div>
+    <ul>
+      <li style="width:20%; display:inline-block">
+        <select style="width:100%" class="select" ng-model="dataUserMerchandise.cc" required>
+          <option ng-repeat="country in country" value="{{country.country_code}}">{{country.country_code}}</option>
+        </select>
+      </li>
+      <li style="width:62%; display:inline-block">
+        <input type="tel" onkeypress='return event.charCode >= 48 && event.charCode <= 57' 
+                       id="userphonenumber" ng-model="dataUserMerchandise.phone" 
+                       style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 100%; height: 4%; border-radius: 15px;" 
+                       maxlength="15" ng-minlength="8" ng-maxlength="15" required />
+      </li>
+    </ul>
+  </div>
+  <!--<div style="position:relative; margin-top:10px;" align="center">
+            <div>MOBILE NUMBER</div>
+            <input type="tel" 
+                   onkeypress='return event.charCode >= 48 && event.charCode <= 57' 
+                   id="userphonenumber" 
+                   ng-model="dataUserMerchandise.phone" 
+                   style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" 
+                   required />
+        </div>-->
+  <div style="position:relative; margin-top:10px;" align="center">
+    <div>FULL ADDRESS</div>
+    <textarea id="useraddress" ng-model="dataUserMerchandise.address" 
+                       style="text-transform: uppercase;text-align:center; resize:none; border: 1px solid #FEBB2F; width: 83%; height: 60px; border-radius: 15px;" 
+                       required></textarea>
+    <!--<input type="text" id="useraddress" ng-model="dataUserMerchandise.address" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" required/>
+-->  </div>
+  <div style="position:relative; margin-top:10px;" align="center">
+    <div>COUNTRY</div>
+    <select ng-disabled="!dataUserMerchandise.address" class="select" ng-model="dataUserMerchandise.country" required>
+      <option ng-repeat="country in country" value="{{country.country_name}}">{{country.country_name}}</option>
+    </select>
+  </div>
+  <!--<div style="position:relative; margin-top:10px;" align="center">
+            <div>STATE</div>
+            <input type="text" id="userstate" ng-model="dataUserMerchandise.state" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" required/>
+        </div>
+        <div style="position:relative; margin-top:10px;" align="center">
+            <div>CITY</div>
+            <input type="text" id="usercity" ng-model="dataUserMerchandise.city" style="text-transform: uppercase;text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" required/>
+        </div>--> 
+  <!--<div style="position:relative; margin-top:10px;" align="center">
+            <div>STATE</div>
+            <select ng-disabled="!dataUserMerchandise.address" class="select" ng-model="dataUserMerchandise.prov" required>
+                <option ng-repeat="prov in provs" value="{{prov.prov_id}}">{{prov.prov_name}}</option>
+            </select>
+        </div>
+        <div style="position:relative; margin-top:10px;" align="center">
+            <div>CITY</div>
+            <select ng-disabled="!dataUserMerchandise.prov" class="select" ng-model="dataUserMerchandise.kota" required>
+                <option ng-repeat="city in getCities(dataUserMerchandise.prov)">{{city}}</option>
+            </select>
+        </div>-->
+  <div style="position:relative; margin-top:10px;" align="center">
+    <div>ZIP CODE</div>
+    <input type="number" 
+                   onkeypress='return event.charCode >= 48 && event.charCode <= 57' 
+                   id="userzipcode" 
+                   ng-model="dataUserMerchandise.zipcode" 
+                   style="text-transform: uppercase; text-align:center; border: 1px solid #FEBB2F; width: 83%; height: 4%; border-radius: 15px;" 
+                   required />
+  </div>
+  <div class="" style="margin-top:20px;"> <span id="cancelExpandIsland" ng-click="PopupUserMerchandise.close()">Close</span>
+    <button class="ok-button" type="submit" id="expandIsland" ng-disabled="myForm.$invalid">Next</button>
+  </div>
+  <div style="position:relative; margin-top:5px;" align="left">
+    <ul style="margin-left:60px">
+      <li style="background:url(asset/img/redeem/mail.png); padding-left:20px; background-repeat:no-repeat; background-position:left; vertical-align:middle">support@10multi.id</li>
+     <!-- <li style="display:inline-block">support@10multi.id</li>-->
+    </ul>
+  </div>
+</form>
+<!--ng-disabled="myForm.$invalid"-->

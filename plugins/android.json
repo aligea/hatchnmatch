@@ -1,0 +1,93 @@
+{
+    "prepare_queue": {
+        "installed": [],
+        "uninstalled": []
+    },
+    "config_munge": {
+        "files": {}
+    },
+    "installed_plugins": {
+        "cc.fovea.cordova.purchase": {
+            "BILLING_KEY": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmgL+0bCb/1TNSB6Q1gJK6kR0bagj++/QEmLPhaedIrlypc8moVz2ixaB42FVlR8cjHMmVzeStIxuZ6kRzEsVPYZxFHP+tM/VH79HM3G5bQoblIHE6AU6PS4jFfG2MydiG4oImL8qpmUuTsldD0dcgJmRlCeio1vS9P3Pirid27g9mN/MjB5BjB0oWHxSFF7qJCGWriIaF7vBilQ/5ymjPWMZNSywueICnywxlsknck0QRJ0WOtK/KgL2JABQVzaQa7y4EFNk9Px3rKzXwIoIqFlxsX7nuGRbYwbnJpgWMua487sFEPuyvfsbgX3sr6HzWMmVqAobIsc+FtI04bN9AQIDAQAB",
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-app-version": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-console": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-crosswalk-webview": {
+            "XWALK_VERSION": "21+",
+            "XWALK_LITEVERSION": "xwalk_core_library_canary:17+",
+            "XWALK_COMMANDLINE": "--disable-pull-to-refresh-effect",
+            "XWALK_MODE": "embedded",
+            "XWALK_MULTIPLEAPK": "true",
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-device": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-dialogs": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-file": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-game": {
+            "APP_ID": "487763627758",
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-nativeaudio": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-save-image": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-statusbar": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-whitelist": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-x-socialsharing": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "de.appplant.cordova.plugin.local-notification": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "ionic-plugin-keyboard": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "phonegap-plugin-barcodescanner": {
+            "CAMERA_USAGE_DESCRIPTION": " ",
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "de.schchr.cordova.plugin.timers": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-root-detection": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "com.lampa.startapp": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-file-transfer": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "com.moust.cordova.videoplayer": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        }
+    },
+    "dependent_plugins": {
+        "cordova-plugin-app-event": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-compat": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        },
+        "cordova-plugin-extras-google-play-services": {
+            "PACKAGE_NAME": "com.sepuluhmultindo.hatchmarket"
+        }
+    }
+}

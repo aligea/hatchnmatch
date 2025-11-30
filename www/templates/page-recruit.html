@@ -1,0 +1,38 @@
+<div ng-controller="RecruitCtrl">
+    <div class="titleWrapper">Recruit</div>
+
+
+    <div style="text-align: center;">
+        <div style="width:40%; margin: 0 auto;line-height: 0;">
+            <img style="max-width: 100%;" alt="energy" ng-src="hatchnmatch/assets/energy-{{totalEnergy}}.png">
+            <div style="max-width: 40%;margin: 0 auto;" ng-show="totalEnergy < 5">
+                <img style="max-width: 100%;" alt="refill energy" class="clickable"
+                     ng-click="buyEnergy()"
+                     ng-src="hatchnmatch/assets/btn-buyenergy.png"/>
+            </div>
+            <div style="text-align: center;margin-top: 5px;font-size: larger;font-weight: bold;" class="assertive" ng-show="isShowCountdown">{{countdownText}}</div>
+        </div>
+     
+        <div style="width:100%;margin: 0 auto;position: absolute;">
+            <div style="width: 10%;margin-left: 80%;">
+                <img alt="environtment" style="max-width: 100%;"
+                     ng-click="openExchange()" class="clickable"
+                     src="hatchnmatch/assets/btn-exchange.png" />
+            </div>
+        </div>
+
+        <div style="width:75%;margin: 0 auto;">
+            <img alt="environtment" style="max-width: 100%;" src="hatchnmatch/assets/environtment2.png"
+                ng-click="playHnm()" ng-disabled="totalEnergy === 0" ng-show="totalEnergy > 0" 
+                 />
+        </div>
+
+        <div style="width: 30%;margin: 0 auto;">
+            <img alt="play" style="max-width: 100%;" class='clickable'  ng-src="hatchnmatch/assets/btn-play1.png"
+                 ng-click="playHnm()" ng-disabled="totalEnergy === 0" ng-show="totalEnergy > 0" />
+        </div>
+        
+        <div style="text-align: center;" class="assertive" ng-show="totalEnergy === 0">You're out of energy.</div>
+        <button class="button button-balanced" ng-click="buyEnergy()" ng-show="totalEnergy === 0">Refill Energy</button>
+    </div>
+</div>

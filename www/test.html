@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html>
+    <!-- * Please see the included README.md file for license terms and conditions. -->
+
+    <head>
+        <title>Hatch Market</title>
+        <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+        <!-- see http: //webdesign.tutsplus.com/tutorials/htmlcss-tutorials/quick-tip-dont-forget-the-viewport-meta-tag -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <!--<meta http-equiv="Access-Control-Allow-Origin" content="*" >-->
+        <style>
+            /* following two viewport lines are equivalent to the meta viewport statement above, needed for Windows */
+            /* see http://www.quirksmode.org/blog/archives/2014/05/html5_dev_conf.html and http://dev.w3.org/csswg/css-device-adapt/ */
+
+            @-ms-viewport {
+                width: 100vw;
+                zoom: 100%;
+            }
+
+            @viewport {
+                width: 100vw;
+                zoom: 100%;
+            }
+
+            @-ms-viewport {
+                user-zoom: fixed;
+            }
+
+            @viewport {
+                user-zoom: fixed;
+            }
+        </style>
+        <script src="cordova.js"></script>
+
+    </head>
+
+    <body >
+        <script src="lib/ionic/js/ionic.bundle.min.js"></script>
+        <script src="asset/js/jquery.min.js"></script>
+        <script src="lib/pixi.js/dist/pixi.min.js"></script>
+        <script src="lib/sound.js/sound.js"></script>
+        <script src="lib/pixi-spine/bin/pixi-spine.js"></script>
+
+       
+        <script src="script/app-global-functions.js"></script>
+      
+        <script>
+            var assets = [];
+            assets.push({name: 'anim_spectacular', url: 'hatchnmatch/animations/spectacular/skeleton.json'});
+
+            PIXI.loader.add(assets).load(function (loader, res) {
+                var spineData = res.anim_spectacular.spineData;
+                var spineChar = new PIXI.spine.Spine(spineData);
+            });
+        </script>
+
+        <!--<script src="hatchnmatch//main.js"></script>-->
+
+    </body>
+
+</html>
