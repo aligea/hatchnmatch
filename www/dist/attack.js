@@ -390,7 +390,7 @@
     //var serverURL = 'http://10multi.azurewebsites.net/_dev/API/index.php';
     //var serverURL = 'http://10multindo:800/_API';
     //var serverURL = 'http://hatchmarket.southeastasia.cloudapp.azure.com:8080';
-    var serverURL = 'http://207.46.234.140/API-test/index.php';
+    var serverURL = 'https://teststage.scorpionmonitor.org/API/index.php';
     //var serverURL = 'http://hatchmarket.southeastasia.cloudapp.azure.com:800';
     //var serverURL = 'http://127.0.0.1';
     var rendererOptions = {
